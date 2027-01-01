@@ -1,0 +1,30 @@
+[server]
+address = "127.0.0.1"
+headless = false
+showEmailPrompt = false
+fileWatcherType = "none"
+runOnSave = false
+maxUploadSize = 1000
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+serverAddress = "127.0.0.1"
+
+[client]
+toolbarMode = "viewer"          # sağ üst menüde Light / Dark / System seçimi görünür
+showErrorDetails = "none"
+showSidebarNavigation = false
+
+# Açık ve koyu görünüm. Seçimi Streamlit'in kendi menüsü yapar ve tarayıcıda hatırlar.
+[theme.light]
+primaryColor = "#A8492B"
+backgroundColor = "#FFFDF9"
+secondaryBackgroundColor = "#F6EEE4"
+textColor = "#2E2A26"
+
+[theme.dark]
+primaryColor = "#B85432"
+backgroundColor = "#1B1917"
+secondaryBackgroundColor = "#2A2623"
+textColor = "#F1E9DF"
