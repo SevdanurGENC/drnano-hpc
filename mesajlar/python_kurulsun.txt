@@ -1,0 +1,6 @@
+
+  Bilgisayarınızda uygun bir Python bulunamadı.
+
+  Python 3.13 şimdi kurulsun mu? (python.org'un kendi kurucusu kullanılır.)
+  Kurulsun: E yazıp Enter'a basın.   Kurulmasın: H yazıp Enter'a basın.
+

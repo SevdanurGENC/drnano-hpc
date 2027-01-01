@@ -1,0 +1,4 @@
+
+  İlk kurulum yapılıyor. İnternet hızınıza göre birkaç dakika sürebilir.
+  Ekranda İngilizce yazılar akması normaldir. Lütfen pencereyi kapatmayın.
+

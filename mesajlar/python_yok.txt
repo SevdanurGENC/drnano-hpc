@@ -1,0 +1,7 @@
+
+  Bilgisayarınızda uygun bir Python bulunamadı.
+
+  1. Tarayıcıda şu adresi açın:  https://www.python.org/downloads/windows/
+  2. Python 3.13 için "Windows installer (64-bit)" dosyasını indirin.
+  3. Kurarken ilk ekrandaki "Add python.exe to PATH" kutusunu işaretleyin.
+  4. Kurulum bitince bu pencereyi kapatıp baslat.bat'a yeniden çift tıklayın.

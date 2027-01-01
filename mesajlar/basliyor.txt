@@ -1,0 +1,7 @@
+
+  DrNano HPC açılıyor. Birazdan tarayıcınızda görünecek.
+  Açılmazsa aşağıda "Local URL" yanında yazan adresi tarayıcıya yapıştırın.
+
+  Paneli kullanırken bu siyah pencere AÇIK kalmalı.
+  İşiniz bitince pencereyi kapatmanız yeterli. Kuyruktaki işleriniz etkilenmez.
+

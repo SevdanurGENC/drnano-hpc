@@ -1,0 +1,5 @@
+
+  Panel kapandı ya da açılamadı.
+
+  Siz kapattıysanız sorun yok. Kendiliğinden kapandıysa baslat.bat'a yeniden
+  çift tıklayın. Sürerse yukarıdaki yazıların ekran görüntüsünü alın.

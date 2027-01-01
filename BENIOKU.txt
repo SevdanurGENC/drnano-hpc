@@ -1,0 +1,55 @@
+﻿DrNano HPC  sürüm 0.1.0
+Süper bilgisayarları kolayca kullanın
+
+Kişisel bir yardımcı araçtır. Resmi bir ürün değildir; TÜBİTAK ULAKBİM ile
+bağlantısı yoktur.
+
+KURULUM (bir kez)
+1. ZIP dosyasına sağ tıklayıp "Tümünü ayıkla" deyin. Kısa bir yer seçin,
+   örneğin C:\drnano-hpc. OneDrive klasörü seçmeyin.
+2. Bilgisayarınızda Python yoksa python.org'dan Python 3.13 (64-bit) kurun.
+   İlk ekranda "Add python.exe to PATH" kutusunu işaretleyin.
+3. baslat.bat dosyasına çift tıklayın. İlk açılış birkaç dakika sürebilir.
+
+   Windows "bilgisayarınızı korudu" uyarısı gösterebilir. Dosyayı nereden
+   aldığınızı biliyorsanız "Ek bilgi" > "Yine de çalıştır" seçeneği vardır.
+
+HER KULLANIMDA
+1. OpenVPN'i açıp TRUBA profiline bağlanın.
+2. baslat.bat'a çift tıklayın. Panel tarayıcıda açılır.
+3. Bağlan sayfasında kayıtlı bağlantınızı seçin ya da parolanızı yazın.
+4. İşiniz bitince siyah pencereyi kapatın. Kuyruktaki işleriniz sürer.
+
+BİLMENİZ GEREKENLER
+- Dil: soldaki menüden Türkçe ya da English seçin.
+- Açık/koyu görünüm: sağ üstteki üç nokta menüsü (Light, Dark, System).
+- Parolanız panelin dosyalarına yazılmaz. İsterseniz Windows'un kendi kasasında
+  hatırlanır. Paneli bilgisayardan kaldırmadan önce Bağlan sayfasında
+  kayıtlı bağlantınızı silin; kasadaki parola da silinir.
+- Panel yalnızca sizin bilgisayarınızda çalışır, internete açılmaz.
+- İndirilen dosyalar: İndirilenler klasörünün içinde panelin adını taşıyan
+  klasör.
+- Yarım kalan indirmeler .part uzantısıyla saklanır; yeniden İndir derseniz
+  kaldığı yerden sürer.
+- Scratch'teki dosyalar en fazla 30 gün kalır ve yedeği yoktur.
+- "veri" klasöründe yalnızca kullanıcı adınız, parolasız kayıtlı bağlantılarınız, dil seçiminiz, son sunucu ve klasör, onayladığınız sunucu kimlikleri
+  ve takip ettiğiniz işlerin numarası, adı, klasörü ve zamanı tutulur.
+
+İNDİRME TAKILIRSA
+1. VPN bağlantısını kesin. OpenVPN simgesine sağ tıklayın, TRUBA profilinde
+   "Edit Config" deyin.
+2. Dosyanın en üstüne şu satırı ekleyip kaydedin:   mssfix 1200
+3. VPN'i yeniden bağlayıp tekrar deneyin.
+Bazı bağlantılarda işe yarıyor; garanti değildir. Geri almak için
+satırı silip yeniden bağlanın. Yeni .ovpn indirirseniz satırı yeniden ekleyin.
+Sürerse Bağlan sayfasındaki "Bağlantıyı test et" düğmesini kullanın.
+
+VPN BAĞLANMAZSA
+VPN dosyasındaki (.ovpn) sertifikanın süresi dolmuş olabilir. Tarihi nasıl
+kontrol edeceğiniz Bağlan sayfasındaki "VPN bağlanmıyorsa" bölümünde yazar.
+Güncel dosya: https://docs.truba.gov.tr
+
+KALDIRMAK İÇİN
+Panel klasörünü silmeniz yeterli.
+
+TRUBA desteği: grid-teknik@ulakbim.gov.tr

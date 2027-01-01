@@ -1,0 +1,5 @@
+
+  Panelin dosyaları bulunamadı.
+
+  ZIP dosyasının içinden çalıştırıyor olabilirsiniz. ZIP'e sağ tıklayıp
+  "Tümünü ayıkla" deyin, sonra açılan klasördeki baslat.bat'a çift tıklayın.

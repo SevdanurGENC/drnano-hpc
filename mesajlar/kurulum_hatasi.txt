@@ -1,0 +1,10 @@
+
+  Kurulum tamamlanamadı.
+
+  - İnternet bağlantınızı kontrol edip baslat.bat'a yeniden çift tıklayın.
+  - Okul ya da iş ağındaysanız başka bir ağda deneyin.
+  - Klasör yolu çok uzunsa paneli C:\drnano-hpc gibi kısa bir yere taşıyın.
+  - Yine olmazsa python.org'dan Python 3.13 (64-bit) kurun, bu klasördeki
+    .venv klasörünü silin ve yeniden deneyin.
+
+  Yardım isterken yukarıdaki İngilizce yazıların ekran görüntüsünü ekleyin.
