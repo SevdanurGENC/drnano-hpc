@@ -1,0 +1,21 @@
+# Kişisel veriler: kullanıcı adı ayarı, onaylı sunucu kimlikleri, takip edilen işler
+veri/
+known_hosts
+ayarlar.json
+takip.json
+baglantilar.json
+*.ovpn
+*.pem
+.env
+
+# İndirilenler ve yarım aktarımlar
+indirilenler/
+*.part
+*.part.bilgi
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
